@@ -1,0 +1,15 @@
+{
+  "slug": "services",
+  "title": "Services",
+  "summary": "Find accounting support for the work in front of you, from monthly bookkeeping to transaction planning.",
+  "body": "",
+  "published": true,
+  "menu": true,
+  "order": 0,
+  "noindex": false,
+  "meta_title": "Services | Wanda Nexus",
+  "meta_description": "Find accounting support for the work in front of you, from monthly bookkeeping to transaction planning.",
+  "layout": "services",
+  "image": "",
+  "alt": ""
+}

@@ -1,0 +1,18 @@
+{
+  "brand": "Wanda Nexus",
+  "tagline": "Accounting & advisory",
+  "footer": "Practical guidance for business owners.",
+  "logo": "",
+  "favicon": "/media/mark.svg",
+  "email": "",
+  "phone": "",
+  "social": [],
+  "domain": "",
+  "cta_label": "Get in touch",
+  "cta_path": "/contact/",
+  "hero_label": "Explore services",
+  "hero_path": "/services/",
+  "services_heading": "How we can help",
+  "blog_heading": "From the journal",
+  "all_label": "View all"
+}

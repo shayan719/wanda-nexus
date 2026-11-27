@@ -1,0 +1,13 @@
+{
+  "slug": "payroll-accounting",
+  "title": "Payroll accounting",
+  "summary": "Reconcile payroll costs, deductions and employee-related balances.",
+  "body": "We connect payroll summaries with bank payments and ledger entries so differences can be traced to their source.",
+  "published": true,
+  "menu": false,
+  "order": 3,
+  "noindex": false,
+  "meta_title": "Payroll accounting | Wanda Nexus",
+  "meta_description": "Reconcile payroll costs, deductions and employee-related balances.",
+  "category": "Accounting and reporting"
+}

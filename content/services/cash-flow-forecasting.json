@@ -1,0 +1,13 @@
+{
+  "slug": "cash-flow-forecasting",
+  "title": "Cash flow forecasting",
+  "summary": "Plan for upcoming payments and changes in trading activity.",
+  "body": "We build a rolling view of expected receipts and commitments, then test how collection delays or new costs affect available cash.",
+  "published": true,
+  "menu": false,
+  "order": 10,
+  "noindex": false,
+  "meta_title": "Cash flow forecasting | Wanda Nexus",
+  "meta_description": "Plan for upcoming payments and changes in trading activity.",
+  "category": "Business advisory"
+}

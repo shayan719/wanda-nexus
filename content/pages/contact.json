@@ -1,0 +1,15 @@
+{
+  "slug": "contact",
+  "title": "Contact",
+  "summary": "Tell us what you need help with.",
+  "body": "For a first conversation, outline your business location, the service you need and any upcoming deadlines. Keep confidential documents for an agreed secure channel.",
+  "published": true,
+  "menu": false,
+  "order": 3,
+  "noindex": false,
+  "meta_title": "Contact | Wanda Nexus",
+  "meta_description": "Tell us what you need help with.",
+  "layout": "contact",
+  "image": "",
+  "alt": ""
+}

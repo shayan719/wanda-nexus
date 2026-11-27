@@ -1,0 +1,16 @@
+{
+  "slug": "home",
+  "title": "A clearer view of your business.",
+  "summary": "Accounting, tax and advisory services that help you understand your numbers and decide what comes next.",
+  "body": "",
+  "published": true,
+  "menu": false,
+  "order": 50,
+  "noindex": false,
+  "meta_title": "Wanda Nexus | Accounting, Bookkeeping & Tax Advisory",
+  "meta_description": "Accounting, tax and advisory services that help you understand your numbers and decide what comes next.",
+  "image": "/media/horizon.webp",
+  "alt": "Sunlit skyline beside a green hillside",
+  "layout": "home",
+  "eyebrow": "Accounting & business advisory"
+}

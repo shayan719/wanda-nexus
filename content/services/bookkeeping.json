@@ -1,0 +1,13 @@
+{
+  "slug": "bookkeeping",
+  "title": "Bookkeeping",
+  "summary": "Keep sales, purchases and payments in order throughout the month.",
+  "body": "Share your invoices, receipts and bank activity. We match transactions to supporting records and flag missing evidence before balances roll forward.",
+  "published": true,
+  "menu": false,
+  "order": 1,
+  "noindex": false,
+  "meta_title": "Bookkeeping | Wanda Nexus",
+  "meta_description": "Keep sales, purchases and payments in order throughout the month.",
+  "category": "Accounting and reporting"
+}

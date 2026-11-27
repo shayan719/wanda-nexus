@@ -1,0 +1,15 @@
+{
+  "slug": "about",
+  "title": "About us",
+  "summary": "Practical financial guidance for the people behind the business.",
+  "body": "We work with owners who want to understand what their accounts are telling them. An engagement starts with the decisions you are facing, the records you already keep and the people who use them.\n\nWe bring accounting, controls and advisory work together so that a recommendation can become part of your everyday routine.",
+  "published": true,
+  "menu": true,
+  "order": 1,
+  "noindex": false,
+  "meta_title": "About us | Wanda Nexus",
+  "meta_description": "Practical financial guidance for the people behind the business.",
+  "layout": "article",
+  "image": "/media/team.webp",
+  "alt": "Colleagues discussing business plans in a bright office"
+}

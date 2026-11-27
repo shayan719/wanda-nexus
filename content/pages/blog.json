@@ -1,0 +1,15 @@
+{
+  "slug": "blog",
+  "title": "Journal",
+  "summary": "Field notes on keeping clear records and making informed financial decisions.",
+  "body": "",
+  "published": true,
+  "menu": true,
+  "order": 2,
+  "noindex": false,
+  "meta_title": "Journal | Wanda Nexus",
+  "meta_description": "Field notes on keeping clear records and making informed financial decisions.",
+  "layout": "blog",
+  "image": "",
+  "alt": ""
+}
